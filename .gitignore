@@ -1,0 +1,23 @@
+# .NET
+dotnet/bin/
+dotnet/obj/
+dist/dotnet-local/
+
+# Java
+java/build/
+
+# Artefactos de compilación y distribución
+dist/
+*.dll
+*.pdb
+*.class
+*.zip
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
