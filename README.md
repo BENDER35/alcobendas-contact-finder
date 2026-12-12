@@ -261,3 +261,20 @@ MIT. Consulta [LICENSE](LICENSE).
 - [Didactic guide (English)](docs/GUIA_DIDACTICA.en.md)
 - [Gida didaktikoa (euskera)](docs/GUIA_DIDACTICA.eu.md)
 - [Guía didáutica (asturianu)](docs/GUIA_DIDACTICA.ast.md)
+
+<!-- PLATAFORMAS:INICIO -->
+## Plataformas: Windows · Android (APK) · Termux y espejo GitHub <-> GitLab
+
+| Plataforma | Versión en este repo | Uso |
+|---|---|---|
+| Linux | Programa principal del repo (`dotnet/AlcobendasContactos.csproj`) | Ejecuta el programa como indica el README principal |
+| Windows | `windows/alcobendas-contact-finder.cmd` / `windows/alcobendas-contact-finder.ps1`, o el proyecto .NET: `dotnet/AlcobendasContactos.csproj` | `powershell -ExecutionPolicy Bypass -File windows\alcobendas-contact-finder.ps1 --list` · `windows\alcobendas-contact-finder.cmd` |
+| Android (APK) | `android/alcobendas-contact-finder.apk` (WebView + puente a Termux) | Instala el APK y pulsa «Ejecutar en Termux» (requiere Termux de F-Droid) |
+| Termux | `termux/alcobendas-contact-finder.sh` | `bash termux/alcobendas-contact-finder.sh --install` · `bash termux/alcobendas-contact-finder.sh --list` · `bash termux/alcobendas-contact-finder.sh --run 1` |
+
+- **Espejo bidireccional automático:** GitHub: https://github.com/BENDER35/alcobendas-contact-finder · GitLab: https://gitlab.com/BENDER_5000/alcobendas-contact-finder
+- GitLab → GitHub: *push mirror* nativo de GitLab (Settings → Repository → Mirroring) + respaldo `mirror-pull-gitlab.yml`.
+- GitHub → GitLab: workflow `mirror-to-gitlab.yml` + `scripts/mirror.sh --to gitlab` (sin `--force`; si diverge, avisa).
+- Verificar sin escribir: `bash scripts/mirror.sh --to gitlab --verify` y `bash scripts/mirror.sh --to github --verify`.
+- Detalle completo y comandos de compilación: [`PLATAFORMAS.md`](PLATAFORMAS.md).
+<!-- PLATAFORMAS:FIN -->
